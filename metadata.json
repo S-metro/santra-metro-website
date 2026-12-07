@@ -1,0 +1,6 @@
+{
+  "name": "Santra Metro",
+  "description": "Official developer website for the Santra Metro Android application — homepage, privacy policy, support, and app-ads.txt for GitHub Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "santra-metro-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const root=process.cwd();const m={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.txt':'text/plain; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.ico':'image/x-icon'};http.createServer((req,res)=>{const u=decodeURIComponent((req.url||'/').split('?')[0]);const rel=u==='/'?'index.html':u.replace(/^\\/+/, '');const f=path.resolve(root,rel);if(!f.startsWith(root)){res.writeHead(403);return res.end('Forbidden');}fs.stat(f,(err,st)=>{const target=(!err&&st.isFile())?f:null;if(!target){res.writeHead(404);return res.end('Not Found');}const ext=path.extname(target);res.writeHead(200,{'Content-Type':m[ext]||'application/octet-stream'});fs.createReadStream(target).pipe(res);});}).listen(3000,'0.0.0.0',()=>console.log('Static site listening on http://0.0.0.0:3000'));\"",
+    "build": "node -e \"console.log('Static HTML/CSS/JS website — no build step required.')\"",
+    "lint": "node -e \"const fs=require('fs');['index.html','privacy-policy.html','support.html','app-ads.txt','assets/style.css','assets/main.js'].forEach(f=>{if(!fs.existsSync(f))throw new Error('Missing '+f)});console.log('All static files verified.')\""
+  }
+}

@@ -1,0 +1,7 @@
+# Santra Metro app-ads.txt
+# Developer: Santra-Metro
+# Android Application ID: com.aistudio.santrametro.ngpmet
+#
+# Google AdMob authorized seller entry:
+
+google.com, pub-5269270490501769, DIRECT, f08c47fec0942fa0
