@@ -1,10 +1,10 @@
-# Santra Metro — Developer Website (`santra-metro-website`)
+# Santra Metro - Indicator — Developer Website (`santra-metro-website`)
 
-Static developer website for the **Santra Metro** Android application, ready for hosting on **GitHub Pages** with zero build tools, frameworks, or server-side dependencies.
+Static developer website for the **Santra Metro - Indicator** Android application, ready for hosting on **GitHub Pages** with zero build tools, frameworks, or server-side dependencies.
 
 ## Verified Application Details
 
-- **App Name:** Santra Metro
+- **App Name:** Santra Metro - Indicator
 - **Android Application ID:** `com.aistudio.santrametro.ngpmet`
 - **Developer / Publisher:** Santra-Metro
 - **Support Email:** `santra.metro@gmail.com`
@@ -51,7 +51,7 @@ santra-metro-website/
      git branch -M main
      git remote add origin https://github.com/<your-username>/santra-metro-website.git
      git add .
-     git commit -m "Initial Santra Metro developer website"
+     git commit -m "Update Santra Metro - Indicator developer website"
      git push -u origin main
      ```
 3. **Enable GitHub Pages**:

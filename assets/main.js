@@ -51,7 +51,7 @@
       var details = (issueForm.querySelector("#issue-details").value || "").trim();
 
       var lines = [
-        "App: Santra Metro (Android)",
+        "App: Santra Metro - Indicator (Android)",
         "Device Model: " + (device || "[Not specified]"),
         "Android Version: " + (androidVer || "[Not specified]"),
         "App Version: " + (appVer || "[Not specified]"),
