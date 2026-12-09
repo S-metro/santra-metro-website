@@ -568,6 +568,19 @@ a:hover {
   gap: 1rem;
 }
 
+.screenshot-media {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-subtle);
+}
+
+.screenshot-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .screenshot-frame {
   aspect-ratio: 9 / 16;
   max-height: 420px;

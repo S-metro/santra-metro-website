@@ -16,13 +16,15 @@ Static developer website for the **Santra Metro** Android application, ready for
 
 ```text
 santra-metro-website/
-├── index.html            # Official homepage, verified features, screenshot placeholders & coming-soon notice
+├── index.html            # Official homepage, verified features, app screenshots & coming-soon notice
 ├── privacy-policy.html   # Structured Android Privacy Policy with AdMob & verification placeholders
 ├── support.html          # App details, verified contact email & issue-reporting instructions
 ├── app-ads.txt           # Root AdMob app-ads.txt file with verified Publisher ID
 ├── .nojekyll             # Ensures GitHub Pages serves static files directly
 ├── .gitignore            # Ignores OS/editor temporary files
 ├── README.md             # Deployment instructions for GitHub Pages
+├── public/
+│   └── assets/aistudio/  # Embedded Android app screenshots
 └── assets/
     ├── style.css         # Shared mobile-first orange & white responsive stylesheet
     └── main.js           # Lightweight mobile menu toggle & offline issue summary helper
@@ -31,13 +33,12 @@ santra-metro-website/
 ## Remaining Placeholders to Replace Before Final Release
 
 1. **`index.html`**:
-   - Replace the 3 wireframe containers inside `#screenshots` with real Android screenshot `<img>` tags once captured.
    - Replace the `"Coming soon on Google Play"` notice with the live Google Play Store link once the app is published.
 2. **`privacy-policy.html`**:
    - Review the **Developer Verification Notice** at the top of the page.
    - Replace `[PLACEHOLDER: Effective Date — Confirm upon final publication]`, `[PLACEHOLDER: City, State for Governing Jurisdiction]`, and every `[PLACEHOLDER: ...]` tag covering verified Android permissions, data collection/retention/security statements, AdMob consent/personalization config, external links, and children's privacy scope so it matches your actual Android APK and Google Play Console Data Safety declaration.
 3. **`support.html`**:
-   - Replace `[PLACEHOLDER: App Version — Confirm upon release]`, `[PLACEHOLDER: Google Play Store URL — Add once published]`, and `[PLACEHOLDER: e.g., Within 2–5 business days]` once finalized.
+   - Replace `[PLACEHOLDER: Google Play Store URL — Add once published]` once the app is live on Google Play.
 
 ## How to Upload to GitHub and Enable GitHub Pages
 

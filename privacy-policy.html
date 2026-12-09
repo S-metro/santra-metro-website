@@ -144,14 +144,14 @@
     <section>
       <h2>2. Location Access (Foreground Approximate Only)</h2>
       <p>
-        If you enable <strong>Location Access</strong> in the App and grant the Android approximate location permission (<code>ACCESS_COARSE_LOCATION</code>), the App requests your device's approximate location strictly while in the foreground using Google Play Services (<code>FusedLocationProviderClient</code>) to:
+        If you enable <strong>Location Access</strong> in the App and grant the Android approximate location permission, the App requests your device's approximate location strictly while in the foreground using Google Play Services to:
       </p>
       <ul>
         <li>Auto-select your nearest boarding station on the Home screen; and</li>
         <li>Rank the 3 nearest Nagpur Metro stations by distance on the Nearby screen.</li>
       </ul>
       <p>
-        Santra Metro does <strong>not</strong> request precise GPS permission (<code>ACCESS_FINE_LOCATION</code>) and does <strong>not</strong> access background location. Your coordinates are processed in memory on-device, are not written to Santra Metro local storage, and are never transmitted to any Santra Metro server. Google Play Services operates on your Android device to supply location to the App, and tapping <strong>Navigate</strong> on a station opens an external map application with that station's coordinates under that third-party app's privacy policy.
+        Santra Metro does <strong>not</strong> request precise GPS location permission and does <strong>not</strong> access background location. Your coordinates are processed in memory on-device, are not written to Santra Metro local storage, and are never transmitted to any Santra Metro server. Google Play Services operates on your Android device to supply location to the App, and tapping <strong>Navigate</strong> on a station opens an external map application with that station's coordinates under that third-party app's privacy policy.
       </p>
     </section>
 
@@ -161,21 +161,21 @@
         Santra Metro stores the following preferences and transit data locally on your device:
       </p>
       <ul>
-        <li><strong>Jetpack DataStore (<code>santra_metro_prefs</code>):</strong> Your theme preference (Light / Dark / System) and your Location Access on/off toggle.</li>
-        <li><strong>Room Local Database (<code>santra_metro_offline.db</code>):</strong> Bundled metro lines, stations, offline timetables, and up to 12 recent origin–destination station searches (<code>recent_searches</code>).</li>
+        <li><strong>App Preferences (On-Device Settings):</strong> Your theme preference (Light / Dark / System) and your Location Access on/off toggle.</li>
+        <li><strong>Local Offline Database:</strong> Bundled metro lines, stations, offline timetables, and up to 12 recent origin–destination station searches.</li>
       </ul>
       <p>
-        You can delete saved route search history anytime via <strong>Settings &gt; Clear Saved Search History</strong>, and you can revoke Location permission anytime in Android System Settings. Uninstalling the App removes local app storage on your device; however, if Android Auto Backup or device transfer is enabled on your phone (Android backup is enabled in app configuration via <code>allowBackup="true"</code> and <code>data_extraction_rules.xml</code>), the Android OS may back up and restore local preferences under your Google account backup settings.
+        You can delete saved route search history anytime via <strong>Settings &gt; Clear Saved Search History</strong>, and you can revoke Location permission anytime in Android System Settings. Uninstalling the App removes local app storage on your device; however, if Android Auto Backup or device transfer is enabled on your phone (as supported by the app's Android backup configuration), the Android OS may back up and restore local preferences under your Google account backup settings.
       </p>
     </section>
 
     <section>
       <h2>4. Advertising &amp; Network Connectivity (Google Mobile Ads SDK)</h2>
       <p>
-        Although station lookups and metro schedules work offline, Santra Metro displays banner advertisements to remain free to use. Loading banner advertisements requires network connectivity (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>).
+        Although station lookups and metro schedules work offline, Santra Metro displays banner advertisements to remain free to use. Loading banner advertisements requires internet and network connectivity.
       </p>
       <p>
-        The App integrates the <strong>Google Mobile Ads (AdMob) SDK</strong> (<code>com.google.android.gms:play-services-ads</code> version <strong>25.5.0</strong>) and declares the Android Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>). Google LLC may automatically collect and process device and usage data over encrypted connections—which may include your Android Advertising ID, IP address, app interactions, and crash/performance diagnostics—for advertising, analytics, and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>.
+        The App integrates the <strong>Google Mobile Ads (AdMob) SDK</strong> (version <strong>25.5.0</strong>) and uses the Android Advertising ID permission. Google LLC may automatically collect and process device and usage data over encrypted connections—which may include your Android Advertising ID, IP address, app interactions, and crash/performance diagnostics—for advertising, analytics, and fraud prevention in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>.
       </p>
       <p>
         Santra-Metro does not operate its own ad server, does not receive your Advertising ID, and has not implemented an in-app AdMob consent platform (UMP). You can reset or delete your Advertising ID or limit ad personalization anytime in <strong>Android Settings &gt; Google &gt; Ads</strong> (or Privacy settings, depending on your Android version).
