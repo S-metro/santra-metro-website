@@ -739,6 +739,10 @@ a:hover {
   line-height: 1.7;
 }
 
+.prose-section a {
+  overflow-wrap: anywhere;
+}
+
 .prose-section ul,
 .prose-section ol {
   margin: 0.625rem 0 0;
@@ -996,19 +1000,6 @@ a:hover {
 }
 
 @media (min-width: 768px) {
-  .nav-links {
-    display: flex;
-  }
-
-  .header-cta {
-    display: inline-flex;
-  }
-
-  .menu-toggle,
-  .mobile-nav {
-    display: none;
-  }
-
   .support-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1023,6 +1014,27 @@ a:hover {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+  }
+}
+
+@media (min-width: 1060px) {
+  .header-inner {
+    gap: 1.25rem;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.35rem;
+    font-size: 0.9rem;
+  }
+
+  .header-cta {
+    display: inline-flex;
+  }
+
+  .menu-toggle,
+  .mobile-nav {
+    display: none;
   }
 }
 

@@ -16,10 +16,11 @@ Static developer website for the **Santra Metro - Indicator** Android applicatio
 
 ```text
 santra-metro-website/
-├── index.html            # Official homepage, verified features, app screenshots & coming-soon notice
-├── privacy-policy.html   # Structured Android Privacy Policy with AdMob & verification placeholders
-├── support.html          # App details, verified contact email & issue-reporting instructions
-├── app-ads.txt           # Root AdMob app-ads.txt file with verified Publisher ID
+├── index.html               # Official homepage, verified features, app screenshots & coming-soon notice
+├── information-sources.html # Official Nagpur Metro sources, calculation methodology & disclaimer
+├── privacy-policy.html      # Android Privacy Policy & compliance disclosures
+├── support.html             # App details, verified contact email & issue-reporting instructions
+├── app-ads.txt              # Root AdMob app-ads.txt file with verified Publisher ID
 ├── .nojekyll             # Ensures GitHub Pages serves static files directly
 ├── .gitignore            # Ignores OS/editor temporary files
 ├── README.md             # Deployment instructions for GitHub Pages
@@ -60,6 +61,7 @@ santra-metro-website/
    - Select branch **`main`** and folder **`/ (root)`**, then click **Save**.
 4. **Verify your live URLs** (usually live within 1–2 minutes at `https://<your-username>.github.io/santra-metro-website/`):
    - Homepage: `https://<your-username>.github.io/santra-metro-website/`
+   - Information Sources & Disclaimer: `https://<your-username>.github.io/santra-metro-website/information-sources.html`
    - Privacy Policy: `https://<your-username>.github.io/santra-metro-website/privacy-policy.html`
    - Support: `https://<your-username>.github.io/santra-metro-website/support.html`
    - AdMob verification file: `https://<your-username>.github.io/santra-metro-website/app-ads.txt` *(Note: AdMob crawls `app-ads.txt` at the root of the developer domain listed in Google Play Console—if you use a `github.io` project URL, verify your Developer Website URL setting in Play Console matches AdMob's subdomain crawling requirements).*
